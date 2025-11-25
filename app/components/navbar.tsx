@@ -102,9 +102,7 @@ const Navbar = () => {
                     {/* Column 1 */}
                     <div className="col-md-3">
                       <h6 className="dropdown-header">FFL Apps</h6>
-                      <Link className="dropdown-item" href="/wp">Wireless Printing App</Link>
-                      <Link className="dropdown-item" href="/resources/guides">Blogs for Libraries!</Link>
-                      <Link className="dropdown-item" href="/resources/guides">Incident Management Tool</Link>
+                      <Link className="dropdown-item" href="https://thecommunityhelpdesk.org/">The Community Helpdesk</Link>
                     </div>
 
                     {/* Column 2 */}

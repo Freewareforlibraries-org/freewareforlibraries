@@ -11,7 +11,7 @@ const TechResources = () => {
         </p>
         <div className="alert alert-info border-0 shadow-sm mx-auto mb-5" style={{maxWidth: '800px'}} role="alert">
           <p className="mb-0 text-center">
-            <strong>📚 Bookmark This:</strong> All resources listed are regularly used by library IT professionals worldwide.
+            <strong>Bookmark This:</strong> All resources listed are regularly used by library IT professionals worldwide.
           </p>
         </div>
 

@@ -31,14 +31,14 @@ const Navbar = () => {
               <a
                 className="nav-link dropdown-toggle text-teal-dark hvr-grow"
                 href="#"
-                id="resourcesDropdown"
+                id="communityResourcesDropdown"
                 role="button"
                 data-bs-toggle="dropdown"
                 aria-expanded="false"
               >
                 Community Resources
               </a>
-              <div className="dropdown-menu p-4 mega-menu-content" aria-labelledby="resourcesDropdown">
+              <div className="dropdown-menu p-4 mega-menu-content" aria-labelledby="communityResourcesDropdown">
                 <div className="container">
                   <div className="row">
 
@@ -88,14 +88,14 @@ const Navbar = () => {
               <a
                 className="nav-link dropdown-toggle text-teal-dark hvr-grow"
                 href="#"
-                id="resourcesDropdown"
+                id="digitalResourcesDropdown"
                 role="button"
                 data-bs-toggle="dropdown"
                 aria-expanded="false"
               >
                 Digital Resources
               </a>
-              <div className="dropdown-menu p-4 mega-menu-content" aria-labelledby="resourcesDropdown">
+              <div className="dropdown-menu p-4 mega-menu-content" aria-labelledby="digitalResourcesDropdown">
                 <div className="container">
                   <div className="row">
 
@@ -124,7 +124,7 @@ const Navbar = () => {
                       <Link className="dropdown-item" href="/digital-resources/network-management">Network Management</Link>
                       <Link className="dropdown-item" href="/digital-resources/server-virt-deployment">Servers, Virtualization & Deployment</Link>
                       <Link className="dropdown-item" href="/digital-resources/backup-sharing">Backup, Storage & File Sharing</Link>
-                      <Link className="dropdown-item" href="digital-resources/identity-access">Identity, Access, and Authentication</Link>
+                      <Link className="dropdown-item" href="/digital-resources/identity-access">Identity, Access, and Authentication</Link>
                        <Link className="dropdown-item" href="/digital-resources/monitoring-logging">Monitoring, Logging & Analytics</Link>
                       <Link className="dropdown-item" href="/digital-resources/privacy-security">Privacy & Security</Link>
                       

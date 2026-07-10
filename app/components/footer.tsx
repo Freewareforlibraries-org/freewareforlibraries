@@ -9,7 +9,7 @@ const Footer = () => {
 
           {/* Brand */}
           <div className="col-lg-4">
-            <h5 className="fw-bolder text-teal-light mb-3">🏛️ Freeware for Libraries</h5>
+            <h5 className="fw-bolder text-teal-light mb-3">Freeware for Libraries</h5>
             <p className="text-cream-light footer-description">
               Empowering libraries through open-source technology. We believe access to valuable
               software should not be limited by financial constraints.

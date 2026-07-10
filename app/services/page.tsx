@@ -20,7 +20,6 @@ const services = () => {
 
           <div className="col-md-4">
             <div className="service-card h-100">
-              <div className="service-icon">🖨️</div>
               <span className="badge bg-success mb-3">Live</span>
               <h2 className="fw-bolder text-teal-mid">Wireless Printing</h2>
               <p className="text-teal-dark flex-grow-1">
@@ -38,7 +37,6 @@ const services = () => {
 
           <div className="col-md-4">
             <div className="service-card h-100">
-              <div className="service-icon">🔒</div>
               <span className="badge bg-warning text-dark mb-3">Coming Soon</span>
               <h2 className="fw-bolder text-teal-mid">Security Incident Report System</h2>
               <p className="text-teal-dark flex-grow-1">
@@ -50,7 +48,6 @@ const services = () => {
 
           <div className="col-md-4">
             <div className="service-card h-100">
-              <div className="service-icon">✍️</div>
               <span className="badge bg-warning text-dark mb-3">Coming Soon</span>
               <h2 className="fw-bolder text-teal-mid">Library Blog</h2>
               <p className="text-teal-dark flex-grow-1">

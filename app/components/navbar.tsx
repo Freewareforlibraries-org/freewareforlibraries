@@ -6,7 +6,6 @@ const Navbar = () => {
     <nav className="navbar navbar-expand-lg bg-teal-light text-cream-dark shadow">
       <div className="container-fluid">
         <Link className="navbar-brand fw-bolder" href="/">
-          <span className="brand-icon me-2">🏛️</span>
           <span className="brand-text">Freeware for Libraries</span>
         </Link>
         <button

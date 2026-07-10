@@ -46,7 +46,6 @@ export default function Home() {
           <div className="row g-4">
             <div className="col-md-4">
               <div className="feature-card h-100">
-                <div className="feature-icon-wrap">📚</div>
                 <h3 className="fw-bold text-teal-mid">Digital Resources</h3>
                 <p className="text-teal-dark flex-grow-1">
                   Discover open-source tools for library management, patron computing, makerspaces,
@@ -59,7 +58,6 @@ export default function Home() {
             </div>
             <div className="col-md-4">
               <div className="feature-card h-100">
-                <div className="feature-icon-wrap">🏛️</div>
                 <h3 className="fw-bold text-teal-mid">Community Resources</h3>
                 <p className="text-teal-dark flex-grow-1">
                   Access guides on professional development, budgeting, grants, accessibility,
@@ -72,7 +70,6 @@ export default function Home() {
             </div>
             <div className="col-md-4">
               <div className="feature-card h-100">
-                <div className="feature-icon-wrap">🔄</div>
                 <h3 className="fw-bold text-teal-mid">Alternatives Guide</h3>
                 <p className="text-teal-dark flex-grow-1">
                   Find free replacements for popular paid software. Detailed comparisons and

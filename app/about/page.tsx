@@ -21,7 +21,6 @@ const about = () => {
 
           <div className="col-md-4">
             <div className="about-card h-100">
-              <div className="about-card-icon">🚀</div>
               <h2 className="fw-bolder text-teal-mid">Our Journey</h2>
               <p className="text-teal-dark">
                 Founded with the vision of promoting applications for libraries to use for free, we have
@@ -34,7 +33,6 @@ const about = () => {
 
           <div className="col-md-4">
             <div className="about-card h-100">
-              <div className="about-card-icon">🎯</div>
               <h2 className="fw-bolder text-teal-mid">Our Purpose</h2>
               <p className="text-teal-dark">
                 Our purpose is clear: to support libraries in their mission to serve as hubs of knowledge
@@ -46,7 +44,6 @@ const about = () => {
 
           <div className="col-md-4">
             <div className="about-card h-100">
-              <div className="about-card-icon">🌟</div>
               <h2 className="fw-bolder text-teal-mid">Our Goals</h2>
               <p className="text-teal-dark">
                 We are committed to expanding our offerings, forging partnerships with developers, and

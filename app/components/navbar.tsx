@@ -5,7 +5,10 @@ const Navbar = () => {
   return (
     <nav className="navbar navbar-expand-lg bg-teal-light text-cream-dark shadow">
       <div className="container-fluid">
-        <Link className="navbar-brand text-teal-dark fw-bolder" href="/">Freeware for Libraries</Link>
+        <Link className="navbar-brand fw-bolder" href="/">
+          <span className="brand-icon me-2">🏛️</span>
+          <span className="brand-text">Freeware for Libraries</span>
+        </Link>
         <button
           className="navbar-toggler"
           type="button"
@@ -146,7 +149,7 @@ const Navbar = () => {
 
             {/* Contact */}
             <li className="nav-item">
-              <Link className="nav-link text-teal-dark hvr-grow" href="/contact">Contact</Link>
+              <Link className="nav-link contact-link hvr-grow" href="/contact">Contact</Link>
             </li>
 
           </ul>
